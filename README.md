@@ -10,5 +10,6 @@
 ## 最新归档目录
 
 <!-- SMZDK-ARCHIVE-INDEX:START -->
+- [2026-W53 每周脉络｜AI安全与芯片管制同步收紧，内需换新政策续力](weekly/2026-W53.md)
 - [2026-12-30 早报｜美方在联合国为哈瓦那打击辩护，古巴代表当场强调和平立场](daily/2026/12/2026-12-30-morning.md)
 <!-- SMZDK-ARCHIVE-INDEX:END -->
