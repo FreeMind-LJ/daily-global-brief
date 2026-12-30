@@ -1,2 +1,14 @@
-# daily-global-brief
-每日脉络 · 每天 08:00/18:00 自动提炼全球 150+ 一手信源中文早晚报、每周脉络与持续事件追踪（附免费 RSS）
+# SMZDK · 每日脉络（全球要闻早晚报与每周脉络自动归档）
+
+每天北京时间 **08:00（早报）**、**18:00（晚报）** 及 **每周日晚（每周脉络）** 自动更新，提炼全球 150+ 一手信源的核心主线与持续事件演进。
+
+- 🌐 在线阅读完整脉络与双语精读：[https://smzdk.top](https://smzdk.top/daily-brief?utm_source=github&utm_medium=readme&utm_campaign=archive_home)
+- 🧭 持续事件追踪时间线：[事件追踪](https://smzdk.top/daily-brief/threads?utm_source=github&utm_medium=readme&utm_campaign=archive_home)
+- 📡 公开精简版免费 RSS：`https://smzdk.top/rss/daily-brief.xml`
+- ✈️ Telegram 公开频道：`@smzdk_brief`
+
+## 最新归档目录
+
+<!-- SMZDK-ARCHIVE-INDEX:START -->
+- [2026-12-30 早报｜美方在联合国为哈瓦那打击辩护，古巴代表当场强调和平立场](daily/2026/12/2026-12-30-morning.md)
+<!-- SMZDK-ARCHIVE-INDEX:END -->
