@@ -7,9 +7,15 @@
 - 📡 公开精简版免费 RSS：`https://smzdk.top/rss/daily-brief.xml`
 - ✈️ Telegram 公开频道：[@smzdk_brief](https://t.me/smzdk_brief)
 
-## 最新归档目录
+## 每周脉络归档
 
-<!-- SMZDK-ARCHIVE-INDEX:START -->
+<!-- SMZDK-ARCHIVE-WEEKLY:START -->
+_每周日晚 18:35 正式定版后自动归档_
+<!-- SMZDK-ARCHIVE-WEEKLY:END -->
+
+## 近期早晚报归档
+
+<!-- SMZDK-ARCHIVE-DAILY:START -->
 - [2026-12-30 早报｜美方在联合国为哈瓦那打击辩护，古巴代表当场强调和平立场](daily/2026/12/2026-12-30-morning.md)
 - [2026-12-29 晚报｜美军对古巴实施精确打击，美古紧张关系升级](daily/2026/12/2026-12-29-evening.md)
 - [2026-12-29 早报｜美军打击古巴引发中方回应，美古对抗显著升级](daily/2026/12/2026-12-29-morning.md)
@@ -24,4 +30,4 @@
 - [2026-12-24 晚报｜中美贸易休战延长，关键资源与产业链压力暂时缓和](daily/2026/12/2026-12-24-evening.md)
 - [2026-12-24 早报｜贸易与技术规则同步收紧，AI产业继续加速扩张](daily/2026/12/2026-12-24-morning.md)
 - [2026-12-23 早报｜美芯片出口限制引发股价下挫，中方警告将采取反制](daily/2026/12/2026-12-23-morning.md)
-<!-- SMZDK-ARCHIVE-INDEX:END -->
+<!-- SMZDK-ARCHIVE-DAILY:END -->
